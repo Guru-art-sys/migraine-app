@@ -1,5 +1,5 @@
 // アプリを更新したら、この番号を変える（build.mjs は自動で変える）
-const CACHE = 'migraine-app-v6c74f18e9bf7';
+const CACHE = 'migraine-app-v0612388931e8';
 const FILES = ['./', 'icon-180.png', 'icon-192.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));
